@@ -1,20 +1,20 @@
 {
-  "name": "artheon_sast",
-  "package": "artheon-sast",
-  "version": "1.0.0",
-  "title": "مكتبة artheon_sast — مكتبة language_analyzer للغة APL للغة APL",
-  "description": "مكتبة language_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة language_analyzer.",
-  "entry": "artheon_sast_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "artheon-sast"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "artheon_sast"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-artheon_sast"
+ "name": "artheon_sast",
+ "package": "artheon-sast",
+ "version": "1.0.0",
+ "title": "مكتبة artheon_sast للغة APL",
+ "description": "مكتبة language_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة language_analyzer.",
+ "entry": "artheon_sast_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "artheon-sast"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "artheon_sast"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-artheon_sast"
 }
